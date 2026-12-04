@@ -1,6 +1,6 @@
 # CKAD Labs
 
-Lab writeups from CKAD (Certified Kubernetes Application Developer) prep, using KodeKloud labs as the practice environment. Folder order follows the course section structure (Core Concepts, Multi-Container Pods, Observability, Configuration, Pod Design, Services & Networking, State Persistence), matching the official CKAD exam curriculum weighting.
+Lab writeups from CKAD (Certified Kubernetes Application Developer) prep, using KodeKloud labs as the practice environment. Folder order follows the course section structure (Core Concepts, Multi-Container Pods, Observability, Configuration, Pod Design, Services & Networking, State Persistence).
 
 ## Labs (in course order)
 
@@ -21,5 +21,14 @@ Each section folder contains:
 - `manifests/` — the actual YAML files used
 - `screenshots/` — terminal output / diagrams, where relevant
 
-Section weighting per the official CKAD curriculum:
-Core Concepts (13%), Multi-Container Pods (10%), Observability (18%), Configuration (18%), Pod Design (20%), Services & Networking (13%), State Persistence (8%)
+## Current exam domains
+
+The folders follow the course order. The current [CNCF curriculum](https://www.cncf.io/training/certification/ckad/) groups the exam into five domains:
+
+| Domain | Weight |
+|---|---|
+| Application Design and Build | 20% |
+| Application Deployment | 20% |
+| Application Observability and Maintenance | 15% |
+| Application Environment, Configuration and Security | 25% |
+| Services and Networking | 20% |

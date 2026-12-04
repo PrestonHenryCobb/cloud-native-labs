@@ -2,7 +2,7 @@
 
 **Status: Not started**
 
-Part of hands-on CKAD prep (KodeKloud labs). Maps to course section: Observability (18% of the CKAD exam).
+Part of hands-on CKAD prep (KodeKloud labs). Maps to course section: Observability.
 
 ## Planned topics
 
