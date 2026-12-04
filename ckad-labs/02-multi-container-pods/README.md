@@ -2,7 +2,7 @@
 
 **Status: Not started**
 
-Part of hands-on CKAD prep (KodeKloud labs). Maps to course section: Multi-Container Pods (10% of the CKAD exam).
+Part of hands-on CKAD prep (KodeKloud labs). Maps to course section: Multi-Container Pods.
 
 ## Planned topics
 
