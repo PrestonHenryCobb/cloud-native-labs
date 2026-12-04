@@ -3,7 +3,7 @@
 **Cloud Native & Kubernetes | Cloud Security | AI-Assisted Tooling**
 CompTIA Security+ (Aug 2026) · Studying for CKAD
 
-I'm Preston Cobb, an incoming Computer Science student at Georgia State University Perimeter College (January 2027). This repo holds my labs and write-ups, and links to projects that live in their own repos.
+I'm Preston Cobb, an incoming Computer Science student at Georgia State University (January 2027). This repo holds my labs and write-ups, and links to projects that live in their own repos.
 
 ## Projects
 
